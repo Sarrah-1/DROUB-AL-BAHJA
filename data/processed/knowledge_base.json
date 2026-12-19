@@ -1,0 +1,297 @@
+[
+    {
+        "title": "Jemaa el-Fna",
+        "type": "tourist_place",
+        "content": "Place: Jemaa el-Fna\nFrench name: Jemaa el-Fna\nCategory: things-to-do\nDescription: Main square; juice carts by day, food stalls and performers at night.\nDistance: 0 km (Medina centre)\nDuration: 1-3 hours, at several times of day\nIndicative prices in MAD: [[\"Entry\", \"0\", \"24h\", \"Food stalls set up ~17:00, serve until ~midnight\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Koutoubia Mosque",
+        "type": "tourist_place",
+        "content": "Place: Koutoubia Mosque\nFrench name: Mosquée Koutoubia\nCategory: things-to-do\nDescription: 77 m Almohad minaret, city symbol; prayer hall closed to non-Muslims.\nDistance: 0.5 km from centre\nDuration: 1 hour\nIndicative prices in MAD: [[\"Gardens\", \"0\", \"\", \"Prayer hall closed to non-Muslims\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Bahia Palace",
+        "type": "tourist_place",
+        "content": "Place: Bahia Palace\nFrench name: Palais de la Bahia\nCategory: things-to-do\nDescription: 19th-century palace, 8,000 m2, zellige and carved cedar.\nDistance: 0.5 km from Jemaa el-Fna\nDuration: 1-2 hours\nIndicative prices in MAD: [[\"Adult foreign\", \"100\", \"09:00-17:00\", \"Tickets at door or online\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Saadian Tombs",
+        "type": "tourist_place",
+        "content": "Place: Saadian Tombs\nFrench name: Tombeaux Saadiens\nCategory: things-to-do\nDescription: 16th-century royal tombs, rediscovered 1917.\nDistance: 1.2 km from centre\nDuration: 1 hour\nIndicative prices in MAD: [[\"Adult foreign\", \"100\", \"09:00-17:00\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Ben Youssef Madrasa",
+        "type": "tourist_place",
+        "content": "Place: Ben Youssef Madrasa\nFrench name: Medersa Ben Youssef\nCategory: things-to-do\nDescription: 14th-century Islamic college, carved stucco courtyard.\nDistance: 0.8 km from centre\nDuration: 1-1.5 hours\nIndicative prices in MAD: [[\"Adult\", \"50\", \"09:00-19:00\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "El Badi Palace",
+        "type": "tourist_place",
+        "content": "Place: El Badi Palace\nFrench name: Palais El Badi\nCategory: things-to-do\nDescription: Ruins of 16th-century palace of Sultan Ahmad al-Mansur.\nDistance: 1 km from centre\nDuration: 1-2 hours\nIndicative prices in MAD: [[\"Adult foreign\", \"100\", \"09:00-17:00\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Bab Agnaou",
+        "type": "tourist_place",
+        "content": "Place: Bab Agnaou\nFrench name: Bab Agnaou\nCategory: things-to-do\nDescription: Most ornate of the 19 original gates, 12th century.\nDistance: 0.3 km from Jemaa el-Fna\nDuration: 15-30 minutes\nIndicative prices in MAD: [[\"Entry\", \"0\", \"\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Majorelle Garden",
+        "type": "tourist_place",
+        "content": "Place: Majorelle Garden\nFrench name: Jardin Majorelle\nCategory: things-to-do\nDescription: Cobalt-blue garden created 1923 by Jacques Majorelle, later owned by YSL.\nDistance: 3 km from Medina\nDuration: 1-2 hours\nIndicative prices in MAD: [[\"Garden adult\", \"170\", \"from 08:00\", \"Online timed tickets only (tickets.jardinmajorelle.com); free under 10\"], [\"Garden + Berber Museum\", \"230\", \"\", \"\"], [\"Garden + both museums\", \"330\", \"\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Yves Saint Laurent Museum",
+        "type": "tourist_place",
+        "content": "Place: Yves Saint Laurent Museum\nFrench name: Musée Yves Saint Laurent\nCategory: things-to-do\nDescription: Haute couture museum in a terracotta building by Studio KO.\nDistance: 3 km from Medina\nDuration: 1-1.5 hours\nIndicative prices in MAD: [[\"Museum alone\", \"140\", \"\", \"Closed Wednesday\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Le Jardin Secret",
+        "type": "tourist_place",
+        "content": "Place: Le Jardin Secret\nFrench name: Le Jardin Secret\nCategory: things-to-do\nDescription: Hidden medina garden: exotic and Islamic gardens plus a viewing tower.\nDistance: 0.5 km from Jemaa el-Fna\nDuration: 1-1.5 hours\nIndicative prices in MAD: [[\"Adult\", \"100\", \"\", \"+40 MAD for tower\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Menara Gardens",
+        "type": "tourist_place",
+        "content": "Place: Menara Gardens\nFrench name: Jardins de la Menara\nCategory: things-to-do\nDescription: 12th-century basin, 19th-century pavilion, olive groves.\nDistance: 2 km from Medina\nDuration: 1-1.5 hours\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Maison de la Photographie",
+        "type": "tourist_place",
+        "content": "Place: Maison de la Photographie\nFrench name: Maison de la Photographie\nCategory: things-to-do\nDescription: Photo museum (1870-1960 Moroccan photos) with rooftop terrace.\nDistance: 0.8 km from Jemaa el-Fna\nDuration: 1 hour\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Dar el-Bacha",
+        "type": "tourist_place",
+        "content": "Place: Dar el-Bacha\nFrench name: Dar el-Bacha\nCategory: things-to-do\nDescription: Former Glaoui pasha palace; Museum of Confluences and Bacha Coffee.\nDistance: 0.5 km from Jemaa el-Fna\nDuration: 1-1.5 hours\nIndicative prices in MAD: [[\"Adult\", \"60\", \"\", \"Closed Monday\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Souks of Marrakech",
+        "type": "tourist_place",
+        "content": "Place: Souks of Marrakech\nFrench name: Souks de Marrakech\nCategory: things-to-do\nDescription: Covered market alleys north of Jemaa el-Fna, organised by trade.\nDistance: 0.3 km from centre\nDuration: 2-4 hours (morning best)\nIndicative prices in MAD: [[\"Entry\", \"0\", \"\", \"Start bargaining at ~half of first price\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Mellah - Jewish Quarter",
+        "type": "tourist_place",
+        "content": "Place: Mellah - Jewish Quarter\nFrench name: Mellah - Quartier Juif\nCategory: things-to-do\nDescription: Founded 1558; Lazama synagogue, Miaara cemetery, spice market.\nDistance: 0.5 km from Jemaa el-Fna\nDuration: 1-2 hours\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Palmeraie",
+        "type": "tourist_place",
+        "content": "Place: Palmeraie\nFrench name: Palmeraie\nCategory: things-to-do\nDescription: 13,000-hectare palm grove; camel rides, quad, resorts.\nDistance: 7 km from Medina\nDuration: 2-3 hours\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Ourika Valley",
+        "type": "tourist_place",
+        "content": "Place: Ourika Valley\nFrench name: Vallée de l'Ourika\nCategory: day-trips\nDescription: Atlas valley, Berber villages, Setti Fatma waterfalls.\nDistance: 37 km from Marrakech\nDuration: Half to full day\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Atlas Mountains & Imlil",
+        "type": "tourist_place",
+        "content": "Place: Atlas Mountains & Imlil\nFrench name: Montagnes de l'Atlas & Imlil\nCategory: day-trips\nDescription: Gateway village to Jebel Toubkal (4,167 m).\nDistance: 64 km from Marrakech\nDuration: Full day\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Ouzoud Waterfalls",
+        "type": "tourist_place",
+        "content": "Place: Ouzoud Waterfalls\nFrench name: Cascades d'Ouzoud\nCategory: day-trips\nDescription: 110 m falls, Barbary macaques, olive groves.\nDistance: 150 km from Marrakech\nDuration: Full day\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Essaouira",
+        "type": "tourist_place",
+        "content": "Place: Essaouira\nFrench name: Essaouira\nCategory: day-trips\nDescription: UNESCO coastal town, ramparts, fishing port.\nDistance: 175 km from Marrakech\nDuration: Full day (10-12 hours)\nIndicative prices in MAD: [[\"Supratours bus one way\", \"~80\", \"\", \"2h30\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Casablanca Day Trip",
+        "type": "tourist_place",
+        "content": "Place: Casablanca Day Trip\nFrench name: Excursion à Casablanca\nCategory: day-trips\nDescription: Train trip: Hassan II Mosque, Corniche, Rick's Café.\nDistance: 240 km from Marrakech\nDuration: Full day\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Agafay Desert",
+        "type": "tourist_place",
+        "content": "Place: Agafay Desert\nFrench name: Désert d'Agafay\nCategory: day-trips\nDescription: Rocky desert: camels, quad, glamping, sunset dinners.\nDistance: 30 km from Marrakech\nDuration: Half day to overnight\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Sahara Desert Trip",
+        "type": "tourist_place",
+        "content": "Place: Sahara Desert Trip\nFrench name: Excursion dans le désert du Sahara\nCategory: day-trips\nDescription: Multi-day trip to Merzouga/Zagora dunes.\nDistance: 550 km from Marrakech (Merzouga)\nDuration: 2-3 days minimum\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Aït Ben Haddou",
+        "type": "tourist_place",
+        "content": "Place: Aït Ben Haddou\nFrench name: Aït Ben Haddou\nCategory: day-trips\nDescription: UNESCO fortified ksar, film location.\nDistance: 185 km from Marrakech\nDuration: Full day\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Ouarzazate",
+        "type": "tourist_place",
+        "content": "Place: Ouarzazate\nFrench name: Ouarzazate\nCategory: day-trips\nDescription: Atlas Film Studios, Taourirt Kasbah, Tizi n'Tichka pass.\nDistance: 200 km from Marrakech\nDuration: Full day (10-12 hours)\nIndicative prices in MAD: []\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Horseback Riding",
+        "type": "tourist_place",
+        "content": "Place: Horseback Riding\nFrench name: \nCategory: activities\nDescription: Palmeraie / Agafay / Atlas rides.\nDistance: 10 km from Medina\nDuration: 1.5-3 hours\nIndicative prices in MAD: [[\"Palmeraie 1h ride\", \"from 350\", \"\", \"Marrakech Horse Club\"], [\"2h sunset ride\", \"from 600\", \"\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Hammam Experience",
+        "type": "tourist_place",
+        "content": "Place: Hammam Experience\nFrench name: \nCategory: activities\nDescription: \nDistance: \nDuration: \nIndicative prices in MAD: [[\"Local hammam\", \"10-30\", \"\", \"Bring own soap/glove\"], [\"Medina hammam-spa\", \"250-650\", \"\", \"600-1000 with massage; palace spas from ~1200\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Street Food Tour",
+        "type": "tourist_place",
+        "content": "Place: Street Food Tour\nFrench name: \nCategory: activities\nDescription: \nDistance: \nDuration: \nIndicative prices in MAD: [[\"Full street-food meal on Jemaa el-Fna\", \"40-100\", \"\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Hot Air Balloon",
+        "type": "tourist_place",
+        "content": "Place: Hot Air Balloon\nFrench name: \nCategory: activities\nDescription: \nDistance: \nDuration: \nIndicative prices in MAD: [[\"Shared flight per person\", \"from 1400\", \"Pickup ~05:00, back ~09:00\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Recommended Riads",
+        "type": "tourist_place",
+        "content": "Place: Recommended Riads\nFrench name: \nCategory: riads\nDescription: \nDistance: \nDuration: \nIndicative prices in MAD: [[\"Budget riad per night\", \"300-500\", \"\", \"\"], [\"Mid-range riad per night\", \"600-1500\", \"\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Getting Around",
+        "type": "tourist_place",
+        "content": "Place: Getting Around\nFrench name: \nCategory: practical-info\nDescription: \nDistance: \nDuration: \nIndicative prices in MAD: [[\"Petit taxi short ride (day)\", \"15-35\", \"\", \"Night surcharge up to 50% after 20:00\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Airport Transfer Guide",
+        "type": "tourist_place",
+        "content": "Place: Airport Transfer Guide\nFrench name: \nCategory: practical-info\nDescription: \nDistance: \nDuration: \nIndicative prices in MAD: [[\"Airport taxi to Medina\", \"70-100\", \"\", \"\"], [\"Bus ALSA L19 to Jemaa el-Fna\", \"30\", \"\", \"\"], [\"Riad pickup\", \"100-150\", \"\", \"\"]]\nSource: ORKECH prototype"
+    },
+    {
+        "title": "Majorelle Garden – Garden adult",
+        "type": "price_reference",
+        "content": "Service: Majorelle Garden – Garden adult\nReference minimum price: 170.0 MAD\nReference maximum price: 170.0 MAD\nNotes: Online timed tickets only (tickets.jardinmajorelle.com); free under 10\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Majorelle Garden – Garden + Berber Museum",
+        "type": "price_reference",
+        "content": "Service: Majorelle Garden – Garden + Berber Museum\nReference minimum price: 230.0 MAD\nReference maximum price: 230.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Majorelle Garden – Garden + both museums",
+        "type": "price_reference",
+        "content": "Service: Majorelle Garden – Garden + both museums\nReference minimum price: 330.0 MAD\nReference maximum price: 330.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Yves Saint Laurent Museum – Museum alone",
+        "type": "price_reference",
+        "content": "Service: Yves Saint Laurent Museum – Museum alone\nReference minimum price: 140.0 MAD\nReference maximum price: 140.0 MAD\nNotes: Closed Wednesday\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Bahia Palace – Adult foreign",
+        "type": "price_reference",
+        "content": "Service: Bahia Palace – Adult foreign\nReference minimum price: 100.0 MAD\nReference maximum price: 100.0 MAD\nNotes: Tickets at door or online\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "El Badi Palace – Adult foreign",
+        "type": "price_reference",
+        "content": "Service: El Badi Palace – Adult foreign\nReference minimum price: 100.0 MAD\nReference maximum price: 100.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Saadian Tombs – Adult foreign",
+        "type": "price_reference",
+        "content": "Service: Saadian Tombs – Adult foreign\nReference minimum price: 100.0 MAD\nReference maximum price: 100.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Ben Youssef Madrasa – Adult",
+        "type": "price_reference",
+        "content": "Service: Ben Youssef Madrasa – Adult\nReference minimum price: 50.0 MAD\nReference maximum price: 50.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Le Jardin Secret – Adult",
+        "type": "price_reference",
+        "content": "Service: Le Jardin Secret – Adult\nReference minimum price: 100.0 MAD\nReference maximum price: 100.0 MAD\nNotes: +40 MAD for tower\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Dar el-Bacha – Adult",
+        "type": "price_reference",
+        "content": "Service: Dar el-Bacha – Adult\nReference minimum price: 60.0 MAD\nReference maximum price: 60.0 MAD\nNotes: Closed Monday\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Hammam Experience – Local hammam",
+        "type": "price_reference",
+        "content": "Service: Hammam Experience – Local hammam\nReference minimum price: 10.0 MAD\nReference maximum price: 30.0 MAD\nNotes: Bring own soap/glove\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Hammam Experience – Medina hammam-spa",
+        "type": "price_reference",
+        "content": "Service: Hammam Experience – Medina hammam-spa\nReference minimum price: 250.0 MAD\nReference maximum price: 650.0 MAD\nNotes: 600-1000 with massage; palace spas from ~1200\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Street Food Tour – Full street-food meal on Jemaa el-Fna",
+        "type": "price_reference",
+        "content": "Service: Street Food Tour – Full street-food meal on Jemaa el-Fna\nReference minimum price: 40.0 MAD\nReference maximum price: 100.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Hot Air Balloon – Shared flight per person",
+        "type": "price_reference",
+        "content": "Service: Hot Air Balloon – Shared flight per person\nReference minimum price: 1400.0 MAD\nReference maximum price: 1400.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Recommended Riads – Budget riad per night",
+        "type": "price_reference",
+        "content": "Service: Recommended Riads – Budget riad per night\nReference minimum price: 300.0 MAD\nReference maximum price: 500.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Recommended Riads – Mid-range riad per night",
+        "type": "price_reference",
+        "content": "Service: Recommended Riads – Mid-range riad per night\nReference minimum price: 600.0 MAD\nReference maximum price: 1500.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Horseback Riding – Palmeraie 1h ride",
+        "type": "price_reference",
+        "content": "Service: Horseback Riding – Palmeraie 1h ride\nReference minimum price: 350.0 MAD\nReference maximum price: 350.0 MAD\nNotes: Marrakech Horse Club\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Horseback Riding – 2h sunset ride",
+        "type": "price_reference",
+        "content": "Service: Horseback Riding – 2h sunset ride\nReference minimum price: 600.0 MAD\nReference maximum price: 600.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Day Trips – Group tour per person",
+        "type": "price_reference",
+        "content": "Service: Day Trips – Group tour per person\nReference minimum price: 250.0 MAD\nReference maximum price: 400.0 MAD\nNotes: Essaouira / Aït Ben Haddou\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Day Trips – Grand taxi to Ourika per person",
+        "type": "price_reference",
+        "content": "Service: Day Trips – Grand taxi to Ourika per person\nReference minimum price: 50.0 MAD\nReference maximum price: 80.0 MAD\nNotes: Each way\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Day Trips – Driver per day (short)",
+        "type": "price_reference",
+        "content": "Service: Day Trips – Driver per day (short)\nReference minimum price: 400.0 MAD\nReference maximum price: 600.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Day Trips – Driver per day (long)",
+        "type": "price_reference",
+        "content": "Service: Day Trips – Driver per day (long)\nReference minimum price: 600.0 MAD\nReference maximum price: 900.0 MAD\nNotes: Ouzoud / Aït Ben Haddou\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Essaouira – Supratours bus one way",
+        "type": "price_reference",
+        "content": "Service: Essaouira – Supratours bus one way\nReference minimum price: 80.0 MAD\nReference maximum price: 80.0 MAD\nNotes: 2h30\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Getting Around – Petit taxi short ride (day)",
+        "type": "price_reference",
+        "content": "Service: Getting Around – Petit taxi short ride (day)\nReference minimum price: 15.0 MAD\nReference maximum price: 35.0 MAD\nNotes: Night surcharge up to 50% after 20:00\nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Airport Transfer Guide – Airport taxi to Medina",
+        "type": "price_reference",
+        "content": "Service: Airport Transfer Guide – Airport taxi to Medina\nReference minimum price: 70.0 MAD\nReference maximum price: 100.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Airport Transfer Guide – Bus ALSA L19 to Jemaa el-Fna",
+        "type": "price_reference",
+        "content": "Service: Airport Transfer Guide – Bus ALSA L19 to Jemaa el-Fna\nReference minimum price: 30.0 MAD\nReference maximum price: 30.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    },
+    {
+        "title": "Airport Transfer Guide – Riad pickup",
+        "type": "price_reference",
+        "content": "Service: Airport Transfer Guide – Riad pickup\nReference minimum price: 100.0 MAD\nReference maximum price: 150.0 MAD\nNotes: \nSource: ORKECH price catalogue"
+    }
+]

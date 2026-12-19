@@ -1,0 +1,41 @@
+﻿profile,rank,place_name_v1,place_name_v2
+Nature,1,Le Jardin Secret,Le Jardin Secret
+Nature,2,Palmeraie,Palmeraie
+Nature,3,Menara Gardens,Menara Gardens
+Nature,4,Maison de la Photographie,Majorelle Garden
+Nature,5,Bahia Palace,Atlas Mountains & Imlil
+Culture,1,Bahia Palace,Bahia Palace
+Culture,2,Dar el-Bacha,Yves Saint Laurent Museum
+Culture,3,Yves Saint Laurent Museum,Bab Agnaou
+Culture,4,Maison de la Photographie,Saadian Tombs
+Culture,5,Ben Youssef Madrasa,Ben Youssef Madrasa
+Adventure,1,Horseback Riding,Horseback Riding
+Adventure,2,Atlas Mountains & Imlil,Atlas Mountains & Imlil
+Adventure,3,Palmeraie,Palmeraie
+Adventure,4,Agafay Desert,Ouzoud Waterfalls
+Adventure,5,Ouzoud Waterfalls,Ourika Valley
+Food,1,Casablanca Day Trip,Agafay Desert
+Food,2,Agafay Desert,Dar el-Bacha
+Food,3,Maison de la Photographie,Jemaa el-Fna
+Food,4,Sahara Desert Trip,Street Food Tour
+Food,5,Ourika Valley,Casablanca Day Trip
+Relaxation,1,Palmeraie,Hammam Experience
+Relaxation,2,Le Jardin Secret,Palmeraie
+Relaxation,3,Sahara Desert Trip,Le Jardin Secret
+Relaxation,4,Agafay Desert,Menara Gardens
+Relaxation,5,Maison de la Photographie,Majorelle Garden
+Shopping,1,Souks of Marrakech,Souks of Marrakech
+Shopping,2,Jemaa el-Fna,Jemaa el-Fna
+Shopping,3,Palmeraie,Mellah - Jewish Quarter
+Shopping,4,Dar el-Bacha,Street Food Tour
+Shopping,5,Le Jardin Secret,Dar el-Bacha
+French,1,Bahia Palace,Saadian Tombs
+French,2,Saadian Tombs,Bahia Palace
+French,3,El Badi Palace,Yves Saint Laurent Museum
+French,4,Yves Saint Laurent Museum,El Badi Palace
+French,5,Dar el-Bacha,Bab Agnaou
+Arabic,1,Palmeraie,Palmeraie
+Arabic,2,Menara Gardens,Atlas Mountains & Imlil
+Arabic,3,Maison de la Photographie,Ouzoud Waterfalls
+Arabic,4,Le Jardin Secret,Le Jardin Secret
+Arabic,5,Atlas Mountains & Imlil,Menara Gardens

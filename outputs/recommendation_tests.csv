@@ -1,0 +1,41 @@
+﻿profile,preferences,rank,place_name,similarity_score
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",1,Le Jardin Secret,0.3161604404449463
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",2,Palmeraie,0.285864919424057
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",3,Menara Gardens,0.27035000920295715
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",4,Maison de la Photographie,0.20290298759937286
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",5,Bahia Palace,0.19475559890270233
+Culture,"I enjoy history, museums, palaces and traditional architecture.",1,Bahia Palace,0.3959496021270752
+Culture,"I enjoy history, museums, palaces and traditional architecture.",2,Dar el-Bacha,0.3854764997959137
+Culture,"I enjoy history, museums, palaces and traditional architecture.",3,Yves Saint Laurent Museum,0.3256611227989197
+Culture,"I enjoy history, museums, palaces and traditional architecture.",4,Maison de la Photographie,0.3141973912715912
+Culture,"I enjoy history, museums, palaces and traditional architecture.",5,Ben Youssef Madrasa,0.3115555942058563
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",1,Horseback Riding,0.3339414894580841
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",2,Atlas Mountains & Imlil,0.3168637156486511
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",3,Palmeraie,0.30626657605171204
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",4,Agafay Desert,0.29818958044052124
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",5,Ouzoud Waterfalls,0.28996342420578003
+Food,I want to discover Moroccan traditional food and local cuisine.,1,Casablanca Day Trip,0.42907267808914185
+Food,I want to discover Moroccan traditional food and local cuisine.,2,Agafay Desert,0.41865986585617065
+Food,I want to discover Moroccan traditional food and local cuisine.,3,Maison de la Photographie,0.4034745991230011
+Food,I want to discover Moroccan traditional food and local cuisine.,4,Sahara Desert Trip,0.39584654569625854
+Food,I want to discover Moroccan traditional food and local cuisine.,5,Ourika Valley,0.35884296894073486
+Relaxation,"I want relaxing activities, hammam and peaceful places.",1,Palmeraie,0.39463621377944946
+Relaxation,"I want relaxing activities, hammam and peaceful places.",2,Le Jardin Secret,0.371194988489151
+Relaxation,"I want relaxing activities, hammam and peaceful places.",3,Sahara Desert Trip,0.36275196075439453
+Relaxation,"I want relaxing activities, hammam and peaceful places.",4,Agafay Desert,0.3507234454154968
+Relaxation,"I want relaxing activities, hammam and peaceful places.",5,Maison de la Photographie,0.30517956614494324
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",1,Souks of Marrakech,0.3623020052909851
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",2,Jemaa el-Fna,0.34597906470298767
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",3,Palmeraie,0.33022934198379517
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",4,Dar el-Bacha,0.2816767692565918
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",5,Le Jardin Secret,0.27304983139038086
+French,Je souhaite visiter des monuments historiques et des palais.,1,Bahia Palace,0.51216721534729
+French,Je souhaite visiter des monuments historiques et des palais.,2,Saadian Tombs,0.5008994340896606
+French,Je souhaite visiter des monuments historiques et des palais.,3,El Badi Palace,0.46563488245010376
+French,Je souhaite visiter des monuments historiques et des palais.,4,Yves Saint Laurent Museum,0.4588720500469208
+French,Je souhaite visiter des monuments historiques et des palais.,5,Dar el-Bacha,0.45288795232772827
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,1,Palmeraie,0.30602753162384033
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,2,Menara Gardens,0.2848812937736511
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,3,Maison de la Photographie,0.28300589323043823
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,4,Le Jardin Secret,0.27912938594818115
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,5,Atlas Mountains & Imlil,0.2586354911327362

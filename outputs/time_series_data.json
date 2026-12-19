@@ -1,0 +1,310 @@
+{
+    "annual_statistics": [
+        {
+            "year": 2004,
+            "total_reviews": 1,
+            "average_rating": 5.0
+        },
+        {
+            "year": 2005,
+            "total_reviews": 1,
+            "average_rating": 1.0
+        },
+        {
+            "year": 2006,
+            "total_reviews": 6,
+            "average_rating": 3.17
+        },
+        {
+            "year": 2007,
+            "total_reviews": 11,
+            "average_rating": 3.73
+        },
+        {
+            "year": 2008,
+            "total_reviews": 15,
+            "average_rating": 3.87
+        },
+        {
+            "year": 2009,
+            "total_reviews": 20,
+            "average_rating": 4.0
+        },
+        {
+            "year": 2010,
+            "total_reviews": 22,
+            "average_rating": 4.18
+        },
+        {
+            "year": 2011,
+            "total_reviews": 355,
+            "average_rating": 4.26
+        },
+        {
+            "year": 2012,
+            "total_reviews": 1781,
+            "average_rating": 4.22
+        },
+        {
+            "year": 2013,
+            "total_reviews": 1906,
+            "average_rating": 4.06
+        },
+        {
+            "year": 2014,
+            "total_reviews": 2363,
+            "average_rating": 4.09
+        },
+        {
+            "year": 2015,
+            "total_reviews": 5906,
+            "average_rating": 4.18
+        },
+        {
+            "year": 2016,
+            "total_reviews": 7655,
+            "average_rating": 4.2
+        },
+        {
+            "year": 2017,
+            "total_reviews": 6113,
+            "average_rating": 4.09
+        },
+        {
+            "year": 2018,
+            "total_reviews": 6084,
+            "average_rating": 4.07
+        },
+        {
+            "year": 2019,
+            "total_reviews": 4541,
+            "average_rating": 4.13
+        },
+        {
+            "year": 2020,
+            "total_reviews": 650,
+            "average_rating": 4.29
+        },
+        {
+            "year": 2021,
+            "total_reviews": 9,
+            "average_rating": 4.56
+        }
+    ],
+    "sentiment_trends": [
+        {
+            "year": 2004,
+            "Negative": 0.0,
+            "Neutral": 0.0,
+            "Positive": 100.0
+        },
+        {
+            "year": 2005,
+            "Negative": 100.0,
+            "Neutral": 0.0,
+            "Positive": 0.0
+        },
+        {
+            "year": 2006,
+            "Negative": 33.33,
+            "Neutral": 33.33,
+            "Positive": 33.33
+        },
+        {
+            "year": 2007,
+            "Negative": 27.27,
+            "Neutral": 0.0,
+            "Positive": 72.73
+        },
+        {
+            "year": 2008,
+            "Negative": 20.0,
+            "Neutral": 13.33,
+            "Positive": 66.67
+        },
+        {
+            "year": 2009,
+            "Negative": 20.0,
+            "Neutral": 5.0,
+            "Positive": 75.0
+        },
+        {
+            "year": 2010,
+            "Negative": 9.09,
+            "Neutral": 13.64,
+            "Positive": 77.27
+        },
+        {
+            "year": 2011,
+            "Negative": 5.35,
+            "Neutral": 11.83,
+            "Positive": 82.82
+        },
+        {
+            "year": 2012,
+            "Negative": 6.74,
+            "Neutral": 12.18,
+            "Positive": 81.08
+        },
+        {
+            "year": 2013,
+            "Negative": 9.39,
+            "Neutral": 13.54,
+            "Positive": 77.07
+        },
+        {
+            "year": 2014,
+            "Negative": 8.84,
+            "Neutral": 14.64,
+            "Positive": 76.51
+        },
+        {
+            "year": 2015,
+            "Negative": 6.84,
+            "Neutral": 13.46,
+            "Positive": 79.7
+        },
+        {
+            "year": 2016,
+            "Negative": 6.18,
+            "Neutral": 15.26,
+            "Positive": 78.56
+        },
+        {
+            "year": 2017,
+            "Negative": 8.8,
+            "Neutral": 16.11,
+            "Positive": 75.09
+        },
+        {
+            "year": 2018,
+            "Negative": 9.57,
+            "Neutral": 15.25,
+            "Positive": 75.18
+        },
+        {
+            "year": 2019,
+            "Negative": 9.01,
+            "Neutral": 14.4,
+            "Positive": 76.59
+        },
+        {
+            "year": 2020,
+            "Negative": 5.54,
+            "Neutral": 14.0,
+            "Positive": 80.46
+        },
+        {
+            "year": 2021,
+            "Negative": 0.0,
+            "Neutral": 11.11,
+            "Positive": 88.89
+        }
+    ],
+    "monthly_reviews": {
+        "1": 3584,
+        "2": 3506,
+        "3": 3885,
+        "4": 3533,
+        "5": 3270,
+        "6": 2640,
+        "7": 2280,
+        "8": 2109,
+        "9": 2665,
+        "10": 3709,
+        "11": 3417,
+        "12": 2841
+    },
+    "source_trends": [
+        {
+            "year": 2004,
+            "data.csv": 1,
+            "sample_data.csv": 0
+        },
+        {
+            "year": 2005,
+            "data.csv": 1,
+            "sample_data.csv": 0
+        },
+        {
+            "year": 2006,
+            "data.csv": 6,
+            "sample_data.csv": 0
+        },
+        {
+            "year": 2007,
+            "data.csv": 11,
+            "sample_data.csv": 0
+        },
+        {
+            "year": 2008,
+            "data.csv": 15,
+            "sample_data.csv": 0
+        },
+        {
+            "year": 2009,
+            "data.csv": 20,
+            "sample_data.csv": 0
+        },
+        {
+            "year": 2010,
+            "data.csv": 21,
+            "sample_data.csv": 1
+        },
+        {
+            "year": 2011,
+            "data.csv": 332,
+            "sample_data.csv": 23
+        },
+        {
+            "year": 2012,
+            "data.csv": 1735,
+            "sample_data.csv": 46
+        },
+        {
+            "year": 2013,
+            "data.csv": 1796,
+            "sample_data.csv": 110
+        },
+        {
+            "year": 2014,
+            "data.csv": 2218,
+            "sample_data.csv": 145
+        },
+        {
+            "year": 2015,
+            "data.csv": 2940,
+            "sample_data.csv": 2966
+        },
+        {
+            "year": 2016,
+            "data.csv": 3610,
+            "sample_data.csv": 4045
+        },
+        {
+            "year": 2017,
+            "data.csv": 2610,
+            "sample_data.csv": 3503
+        },
+        {
+            "year": 2018,
+            "data.csv": 2753,
+            "sample_data.csv": 3331
+        },
+        {
+            "year": 2019,
+            "data.csv": 1526,
+            "sample_data.csv": 3015
+        },
+        {
+            "year": 2020,
+            "data.csv": 0,
+            "sample_data.csv": 650
+        },
+        {
+            "year": 2021,
+            "data.csv": 0,
+            "sample_data.csv": 9
+        }
+    ]
+}

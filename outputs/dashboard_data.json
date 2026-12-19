@@ -1,0 +1,107 @@
+{
+    "statistics": {
+        "total_reviews": 37439,
+        "average_rating": 4.14,
+        "total_prices": 10439,
+        "total_catalog_entries": 32
+    },
+    "ratings": {
+        "1": 1308,
+        "2": 1676,
+        "3": 5493,
+        "4": 10992,
+        "5": 17970
+    },
+    "sentiments": {
+        "Positive": {
+            "count": 28962,
+            "percentage": 77.36
+        },
+        "Neutral": {
+            "count": 5493,
+            "percentage": 14.67
+        },
+        "Negative": {
+            "count": 2984,
+            "percentage": 7.97
+        }
+    },
+    "annual_reviews": {
+        "2004": 1,
+        "2005": 1,
+        "2006": 6,
+        "2007": 11,
+        "2008": 15,
+        "2009": 20,
+        "2010": 22,
+        "2011": 355,
+        "2012": 1781,
+        "2013": 1906,
+        "2014": 2363,
+        "2015": 5906,
+        "2016": 7655,
+        "2017": 6113,
+        "2018": 6084,
+        "2019": 4541,
+        "2020": 650,
+        "2021": 9
+    },
+    "price_statistics": [
+        {
+            "category": "General",
+            "count": 1441,
+            "min": 6.47,
+            "max": 34218.0,
+            "mean": 1544.74,
+            "median": 520.0
+        },
+        {
+            "category": "Menu",
+            "count": 6410,
+            "min": 5.0,
+            "max": 992.0,
+            "mean": 72.71,
+            "median": 58.0
+        },
+        {
+            "category": "Menu / Activity",
+            "count": 2588,
+            "min": 5.0,
+            "max": 920.0,
+            "mean": 60.09,
+            "median": 50.0
+        }
+    ],
+    "model_metrics": {
+        "partial_validation": {
+            "test_loss": 0.7684733271598816,
+            "test_accuracy": 0.7405824205183008,
+            "test_precision": 0.5912767820346829,
+            "test_recall": 0.652677813952348,
+            "test_f1": 0.6070564653961552,
+            "test_runtime": 9.3051,
+            "test_samples_per_second": 402.254,
+            "test_steps_per_second": 25.148
+        },
+        "full_validation": {
+            "test_loss": 0.7477080821990967,
+            "test_accuracy": 0.7803900614480364,
+            "test_precision": 0.6696715437803243,
+            "test_recall": 0.6783562571211368,
+            "test_f1": 0.6566699194133299,
+            "test_runtime": 8.9282,
+            "test_samples_per_second": 419.234,
+            "test_steps_per_second": 26.209
+        },
+        "full_test": {
+            "test_loss": 0.7375199198722839,
+            "test_accuracy": 0.7763825808175261,
+            "test_precision": 0.6689126003646854,
+            "test_recall": 0.687134164740626,
+            "test_f1": 0.6608397185038778,
+            "test_runtime": 6.1873,
+            "test_samples_per_second": 604.948,
+            "test_steps_per_second": 37.819
+        }
+    }
+}

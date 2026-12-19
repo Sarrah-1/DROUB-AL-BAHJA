@@ -1,0 +1,41 @@
+﻿profile,preferences,rank,place_name,similarity_score,interest_score,final_score
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",1,Le Jardin Secret,0.4230497181415558,1.0,0.5961347997188569
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",2,Palmeraie,0.4163471460342407,1.0,0.5914429903030396
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",3,Menara Gardens,0.36775535345077515,1.0,0.5574287354946137
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",4,Majorelle Garden,0.31049126386642456,1.0,0.517343881726265
+Nature,"I love nature, peaceful gardens and beautiful landscapes.",5,Atlas Mountains & Imlil,0.3160415589809418,0.5,0.37122909128665926
+Culture,"I enjoy history, museums, palaces and traditional architecture.",1,Bahia Palace,0.4239457845687866,1.0,0.5967620491981507
+Culture,"I enjoy history, museums, palaces and traditional architecture.",2,Yves Saint Laurent Museum,0.3711238205432892,1.0,0.5597866654396058
+Culture,"I enjoy history, museums, palaces and traditional architecture.",3,Bab Agnaou,0.3642706274986267,1.0,0.5549894452095032
+Culture,"I enjoy history, museums, palaces and traditional architecture.",4,Saadian Tombs,0.35974740982055664,1.0,0.5518231868743897
+Culture,"I enjoy history, museums, palaces and traditional architecture.",5,Ben Youssef Madrasa,0.35720667243003845,1.0,0.5500446736812592
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",1,Horseback Riding,0.454726904630661,1.0,0.6183088302612305
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",2,Atlas Mountains & Imlil,0.45244064927101135,1.0,0.6167084455490113
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",3,Palmeraie,0.44063910841941833,1.0,0.6084473609924317
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",4,Ouzoud Waterfalls,0.39204370975494385,1.0,0.5744306027889252
+Adventure,"I love adventure, mountains, hiking and outdoor activities.",5,Ourika Valley,0.3887161910533905,1.0,0.5721013426780701
+Food,I want to discover Moroccan traditional food and local cuisine.,1,Agafay Desert,0.48878592252731323,1.0,0.6421501517295838
+Food,I want to discover Moroccan traditional food and local cuisine.,2,Dar el-Bacha,0.4809975028038025,1.0,0.6366982340812684
+Food,I want to discover Moroccan traditional food and local cuisine.,3,Jemaa el-Fna,0.4213593006134033,1.0,0.5949514985084534
+Food,I want to discover Moroccan traditional food and local cuisine.,4,Street Food Tour,0.4163559675216675,1.0,0.5914491593837738
+Food,I want to discover Moroccan traditional food and local cuisine.,5,Casablanca Day Trip,0.4884102940559387,0.0,0.3418872058391571
+Relaxation,"I want relaxing activities, hammam and peaceful places.",1,Hammam Experience,0.6482388973236084,1.0,0.7537672102451325
+Relaxation,"I want relaxing activities, hammam and peaceful places.",2,Palmeraie,0.4955812692642212,1.0,0.6469068706035614
+Relaxation,"I want relaxing activities, hammam and peaceful places.",3,Le Jardin Secret,0.48679473996162415,1.0,0.6407563269138337
+Relaxation,"I want relaxing activities, hammam and peaceful places.",4,Menara Gardens,0.38517066836357117,1.0,0.5696194648742676
+Relaxation,"I want relaxing activities, hammam and peaceful places.",5,Majorelle Garden,0.12206518650054932,1.0,0.38544562757015227
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",1,Souks of Marrakech,0.4474761486053467,1.0,0.6132332861423493
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",2,Jemaa el-Fna,0.4126686453819275,1.0,0.5888680398464203
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",3,Mellah - Jewish Quarter,0.2879225015640259,1.0,0.5015457451343537
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",4,Street Food Tour,0.3549366593360901,0.0,0.24845565855503082
+Shopping,"I enjoy traditional markets, handicrafts and shopping.",5,Dar el-Bacha,0.3301964998245239,0.0,0.23113754391670227
+French,Je souhaite visiter des monuments historiques et des palais.,1,Saadian Tombs,0.5432307720184326,1.0,0.6802615404129029
+French,Je souhaite visiter des monuments historiques et des palais.,2,Bahia Palace,0.5106390714645386,1.0,0.6574473559856415
+French,Je souhaite visiter des monuments historiques et des palais.,3,Yves Saint Laurent Museum,0.4658707082271576,1.0,0.6261094987392426
+French,Je souhaite visiter des monuments historiques et des palais.,4,El Badi Palace,0.45192602276802063,1.0,0.6163482248783112
+French,Je souhaite visiter des monuments historiques et des palais.,5,Bab Agnaou,0.4109508693218231,1.0,0.587665605545044
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,1,Palmeraie,0.4424823522567749,1.0,0.609737652540207
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,2,Atlas Mountains & Imlil,0.423362672328949,1.0,0.5963538765907288
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,3,Ouzoud Waterfalls,0.3923797607421875,1.0,0.5746658325195313
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,4,Le Jardin Secret,0.39096885919570923,1.0,0.5736781835556031
+Arabic,أحب الطبيعة والحدائق والمناظر الجميلة,5,Menara Gardens,0.37666958570480347,1.0,0.563668715953827

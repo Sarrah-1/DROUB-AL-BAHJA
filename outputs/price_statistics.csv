@@ -1,0 +1,4 @@
+category,count,min,max,mean,median
+General,1441,6.47,34218.0,1544.74,520.0
+Menu,6410,5.0,992.0,72.71,58.0
+Menu / Activity,2588,5.0,920.0,60.09,50.0

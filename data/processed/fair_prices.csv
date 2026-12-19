@@ -1,0 +1,28 @@
+﻿service,min_price,max_price,notes
+Majorelle Garden – Garden adult,170.0,170.0,Online timed tickets only (tickets.jardinmajorelle.com); free under 10
+Majorelle Garden – Garden + Berber Museum,230.0,230.0,
+Majorelle Garden – Garden + both museums,330.0,330.0,
+Yves Saint Laurent Museum – Museum alone,140.0,140.0,Closed Wednesday
+Bahia Palace – Adult foreign,100.0,100.0,Tickets at door or online
+El Badi Palace – Adult foreign,100.0,100.0,
+Saadian Tombs – Adult foreign,100.0,100.0,
+Ben Youssef Madrasa – Adult,50.0,50.0,
+Le Jardin Secret – Adult,100.0,100.0,+40 MAD for tower
+Dar el-Bacha – Adult,60.0,60.0,Closed Monday
+Hammam Experience – Local hammam,10.0,30.0,Bring own soap/glove
+Hammam Experience – Medina hammam-spa,250.0,650.0,600-1000 with massage; palace spas from ~1200
+Street Food Tour – Full street-food meal on Jemaa el-Fna,40.0,100.0,
+Hot Air Balloon – Shared flight per person,1400.0,1400.0,
+Recommended Riads – Budget riad per night,300.0,500.0,
+Recommended Riads – Mid-range riad per night,600.0,1500.0,
+Horseback Riding – Palmeraie 1h ride,350.0,350.0,Marrakech Horse Club
+Horseback Riding – 2h sunset ride,600.0,600.0,
+Day Trips – Group tour per person,250.0,400.0,Essaouira / Aït Ben Haddou
+Day Trips – Grand taxi to Ourika per person,50.0,80.0,Each way
+Day Trips – Driver per day (short),400.0,600.0,
+Day Trips – Driver per day (long),600.0,900.0,Ouzoud / Aït Ben Haddou
+Essaouira – Supratours bus one way,80.0,80.0,2h30
+Getting Around – Petit taxi short ride (day),15.0,35.0,Night surcharge up to 50% after 20:00
+Airport Transfer Guide – Airport taxi to Medina,70.0,100.0,
+Airport Transfer Guide – Bus ALSA L19 to Jemaa el-Fna,30.0,30.0,
+Airport Transfer Guide – Riad pickup,100.0,150.0,

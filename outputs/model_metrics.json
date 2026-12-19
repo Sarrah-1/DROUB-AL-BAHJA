@@ -1,0 +1,32 @@
+{
+    "partial_validation": {
+        "test_loss": 0.7684733271598816,
+        "test_accuracy": 0.7405824205183008,
+        "test_precision": 0.5912767820346829,
+        "test_recall": 0.652677813952348,
+        "test_f1": 0.6070564653961552,
+        "test_runtime": 9.3051,
+        "test_samples_per_second": 402.254,
+        "test_steps_per_second": 25.148
+    },
+    "full_validation": {
+        "test_loss": 0.7477080821990967,
+        "test_accuracy": 0.7803900614480364,
+        "test_precision": 0.6696715437803243,
+        "test_recall": 0.6783562571211368,
+        "test_f1": 0.6566699194133299,
+        "test_runtime": 8.9282,
+        "test_samples_per_second": 419.234,
+        "test_steps_per_second": 26.209
+    },
+    "full_test": {
+        "test_loss": 0.7375199198722839,
+        "test_accuracy": 0.7763825808175261,
+        "test_precision": 0.6689126003646854,
+        "test_recall": 0.687134164740626,
+        "test_f1": 0.6608397185038778,
+        "test_runtime": 6.1873,
+        "test_samples_per_second": 604.948,
+        "test_steps_per_second": 37.819
+    }
+}
