@@ -88,9 +88,16 @@ Les prix sont indicatifs et proviennent du catalogue du prototype.
 Certaines associations entre avis et lieux sont synthetiques et
 ne permettent pas une analyse fiable par lieu touristique.
 
+
 La redistribution des donnees et des ressources doit respecter
 leurs droits d'utilisation.
 
 ## Statut
 
-Prototype universitaire fonctionnel.
+<img width="949" height="437" alt="image" src="https://github.com/user-attachments/assets/244fbfa8-4d58-4086-a68c-5284bb9df1f0" />
+
+<img width="941" height="425" alt="image" src="https://github.com/user-attachments/assets/177f5ef9-0497-4d3f-a84c-e56a9742e172" />
+
+<img width="536" height="407" alt="image" src="https://github.com/user-attachments/assets/83734916-8d42-4250-b4db-ce615c1cdad7" />
+
+<img width="266" height="336" alt="image" src="https://github.com/user-attachments/assets/9cfb1242-8912-4717-8f25-e6d183fbfbbd" />
